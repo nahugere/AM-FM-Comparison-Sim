@@ -1,0 +1,6 @@
+{
+  "name": "AM/FM Radio Communication Simulator",
+  "description": "Interactive undergraduate electrical and computer engineering simulator comparing Amplitude Modulation (AM) and Frequency Modulation (FM) with real FFT spectral analysis, AWGN channel modeling, receiver filtering, and FM threshold investigation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
